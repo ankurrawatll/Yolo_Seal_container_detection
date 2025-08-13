@@ -1,0 +1,7 @@
+ultralytics>=8.1.0,<9
+opencv-python>=4.8
+matplotlib>=3.7
+numpy>=1.24
+tqdm>=4.65
+# Install PyTorch separately per your CUDA/CPU needs: https://pytorch.org/get-started/locally/
+
